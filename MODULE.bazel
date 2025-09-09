@@ -1,0 +1,4 @@
+module(
+    name = "rules_pods",
+    version = "1.0.0",
+)
